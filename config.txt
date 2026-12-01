@@ -1,0 +1,45 @@
+# Network structure
+layerSizes = 102400, 100, 40, 5
+
+# Training/Running Mode
+isTraining = true
+runAfterTraining = false
+keepAlive = 100
+runningInputs = inputs.txt
+
+# Training parameters
+lambda = 0.65
+errorThreshold = 1.0E-5
+maxIterations = 100000
+
+# Weight initialization
+# 0: manual, 1: random, 2: file
+weightLoading = 1        
+minWeight = -1.5
+maxWeight = 1.5
+
+# Truth Table and Testing        
+runWithTable = true
+numberOfTestCases = 25
+
+
+# Output Behavior
+printWeights = false
+saveWeights = true
+
+# File management
+weightLoadingFileName = savedWeights.bin
+weightSavingFileName = savedWeights.bin
+
+#Truth Table
+readFromFolders = true
+tableInPath = table_in.txt
+tableOutPath = table_out.txt
+inputsFolder = images/inputs/
+outputsFolder = images/outputs/
+
+xStart = 1
+xEnd = 5
+
+yStart = 1
+yEnd = 5
