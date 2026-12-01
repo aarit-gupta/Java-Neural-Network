@@ -31,7 +31,7 @@ That's about 10.2 million weights.
 
 Photos 1 to 5 of each finger count (25 in total) are for training. Photo 6 of each (5 in total) is held back for testing, so the network is checked on photos it has never seen.
 
-Each photo was converted to grayscale, cropped to a fixed box centred on the hand, and scaled to 256 × 400 pixels. Every pixel became one value between 0 and 1.
+Each photo was converted to grayscale, cropped to a fixed box centered on the hand, and scaled to 256 × 400 pixels. Every pixel became one value between 0 and 1.
 
 ### File formats
 
